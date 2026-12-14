@@ -9,6 +9,3 @@ elif (tegn== "*"):
  print (tall1, "*", tall2, "= ", tall1*tall2)
 elif (tegn== "-"):
  print (tall1, "-", tall2, "= ", tall1-tall2)
- 
-
-
